@@ -1,7 +1,7 @@
 ### Why use this workflow?
 
 DCP workflow provides a framework that can be used for dosage compensation (DC) analysis for any given set of species.
-Several published DC analyses work on various species [1-6], each DC analyses has a unique workflow to suit the needs of species involved. However, these multiple analyses provide as much ambiguity as information for starting a DC analysis on a new species. This DCP workflow aims to be the starting point for any DC analyses.
+There are several published DC analyses work on various species [1-6]. Each DC analyses has a unique workflow to suit the needs of species involved. However, these multiple analyses provide as much ambiguity as information for starting a DC analysis on a new set of species. This DCP workflow aims to be the starting point for any DC analyses.
 
 ### Tutorial:
 
