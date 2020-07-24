@@ -13,6 +13,7 @@ Several published DC analyses work on various species [1-6], each DC analyses ha
 		- `conda` should be available in the `$PATH`
 		- The workflow was tested in python `3.7` and conda version `4.8.3`.
 		- If conda is installed properly you should see `(base)` before the hostname on the terminal.
+                ![conda](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/conda_installation.png)
 
 - Once conda is installed and in the `$PATH`, install snakemake.
 
@@ -27,6 +28,7 @@ Several published DC analyses work on various species [1-6], each DC analyses ha
 		- This create a snakemake environment where `snakemake` and all of its dependencies are installed.  
 		- The snakemake workflow was created and tested in `5.19.3`.
 		- To check if snakemake is installed properly, activate the environment and type `snakemake --version` as follows.
+                ![](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/snakemake.png)
 
 - Finally, install `singularity`.
 	- [singularity](https://sylabs.io/guides/3.5/user-guide/quick_start.html#quick-installation-steps)
@@ -75,6 +77,7 @@ Several published DC analyses work on various species [1-6], each DC analyses ha
 			- This adds singularity to `/usr/local/bin` and should be available in your `$PATH`
 		- The workflow was tested in singularity version `3.5.3`
 		- To check if singularity is installed properly, type `singularity version`
+                ![singularity](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/singularity.png)
 
 #### Dry Run:
 
@@ -88,6 +91,8 @@ git clone https://github.com/rameshbalan/dcp.git
 # change the working directory to dcp
 cd dcp
 ```
+![workflow](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/download_dcp.png)
+
 The directories and their contents are as follows:
 
 |S. No|File/Directory|Purpose|
@@ -104,7 +109,7 @@ For the purpose of this tutorial, the `config.yml` is configured and the `data` 
 
 For analyses with a different dataset, replace the `data` directory with your data. Please hold all your sequence files, samples and tree in a single directory.
 
-Test the order and the number of jobs for the workflow as follows.
+Test the number of jobs for the workflow as follows.
 
 ```bash
 snakemake --cores 16 --use-conda --use-singularity -np
@@ -117,6 +122,9 @@ snakemake --cores 16 --use-conda --use-singularity -np
 |3.|--use-singularity|Flag to use container image. `Trinity` is involved from the container image.|
 |4.|-n|Flag to Dry-Run|
 |5.|-p|Flag to print the dry-run output to the terminal|
+
+![dry](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/dry.png)
+![dry_run](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/dry_run.png)
 
 #### Run:
 
