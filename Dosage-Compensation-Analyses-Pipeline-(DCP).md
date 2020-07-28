@@ -135,12 +135,33 @@ snakemake --cores 16 --use-conda --use-singularity
 ```
 
 #### Results:
+Once the run is complete, the directory structure is as follows.
 
-will be updated soon...
+![](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/results.png)
+ 
+|S.No|File/Directory|Content|
+|:---|--------------|------:|
+|1.|logs/|This directory contains a log file for each job in the workflow. Note: Some log files may be empty unless an error occours in that job.|
+|2.|report.html|The overall results file. This file has the graph comparing the expression Neo-X genes vs its ancestral state. Note: The graphs are interactive and may load slowly in browsers|
+|3.|results/|This directory has all the important results file for each rule.|
+|4.|tmp/|This directory is created by cd-hit during the clustering process.|
+|5.|tmp_dir/|This directory has all the temporary files / ancillary results files. Note: If you happen to encounter an error in the report rule, please move the all the contents from tmp_dir to the dcp/ directory.|
 
-### Workflow output:
+#### More Info on the results directory:
 
-will be updated soon...
+The results directory has the output/a copy of the output from each job. The directory list is as follows.
+
+![]()
+|S.No|Directory|Content|
+|:---|--------------|------:|
+|1.|blast_files/|This directory contains a blast output file for *each common orthogroups* blasted against the reference protein database.|
+|2.|busco/|This directory contains two short busco summary file for each species. A summary file after trinity assembly and another one after clustering and predicting the coding sequences and protein (rule nr95_clear_transdecoder_predict_aa). Using this directory is the BUSCO summary graph is generated.|
+|3.|proteomes/|This directory has the (nr95_transdecoder) predicted protein sequence file that is used for Orthofinder. The orthofinder results are inside this directory.|
+|4.|quants/|This directory houses a directory for each sample in your analyses and has the expression estimates from salmon|
+...
+
+The files list in results is as follows.
+
 
 ### Release and proposed features:
 
