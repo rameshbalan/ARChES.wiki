@@ -163,7 +163,7 @@ The results directory has the output/a copy of the output from each job. The dir
 |5.|[species_name]|This directory has the trinity output files and the renamed initial *de novo* transcriptome assembly. In the tutorial, the directories are named `G_corn`, `T_brev`, `T_cast`, `T_conf`, `T_frem`.|
 |6.|[species_name]_nr95| This directory is created after indexing the processed transcriptome of each species by `salmon`. In the tutorial, the directories are named `G_corn_nr95`, `T_brev_nr95`, `T_cast_nr95`, `T_conf_nr95`, `T_frem_nr95`.|
 
-The files list in results is as follows.
+The files list in the results is as follows.
 ![](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/results_files.png)  
 
 |S.No|File|Content|
