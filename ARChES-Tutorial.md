@@ -160,10 +160,23 @@ The results directory has the output/a copy of the output from each job. The dir
 |2.|busco/|This directory contains two short busco summary file for each species. A summary file after trinity assembly and another one after clustering and predicting the coding sequences and protein (rule nr95_clear_transdecoder_predict_aa). Using this directory is the BUSCO summary graph is generated.|
 |3.|proteomes/|This directory has the (nr95_transdecoder) predicted protein sequence file that is used for Orthofinder. The orthofinder results are inside this directory.|
 |4.|quants/|This directory houses a directory for each sample in your analyses and has the expression estimates from salmon|
-...
+|5.|[species_name]|This directory has the trinity output files and the renamed initial *de novo* transcriptome assembly. In the tutorial, the directories are named `G_corn`, `T_brev`, `T_cast`, `T_conf`, `T_frem`.|
+|6.|[species_name]_nr95| This directory is created after indexing the processed transcriptome of each species by `salmon`. In the tutorial, the directories are named `G_corn_nr95`, `T_brev_nr95`, `T_cast_nr95`, `T_conf_nr95`, `T_frem_nr95`.|
 
 The files list in results is as follows.
 ![](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/results_files.png)  
+
+|S.No|File|Content|
+|:---|--------------|------:|
+|1.|blastp_[species_name].outfmt6|This file is created by blasting each predicted protein sequence file from the 1st `transdecoder_longorfs` rule.|
+|2.|[species_name]_nr95.fasta|This file has the clustered transcriptome from `cluster_cdhitest` rule.|
+|3.|[species_name]_nr95.fasta.clstr|This is a summary file about the clustered transcriptome from `cluster_cdhitest` rule.|
+|4.|[species_name]_nr95.fasta.transdecoder.cds|This is the processed transcriptome that can be used for any other downstream analyses. In this tutorial, this file is used by salmon for transcriptome indexing|
+|5.|[species_name]_TMM.txt|This file has the TMM normalized expression results for all samples in a species.|
+|6.|[species_name]_TMM_ann.txt|To the `[species_name]_TMM.txt`, using the `annotated_blast_file.txt`, chromosome name, number and other annotation information is added to this file for each species.|
+|7.|[species_name]_TMM_ann_out.png|This graph provides an understanding of dosage balance in each species.|
+|8.|annotated_blast_file.txt|Refer 6.|
+|9.|all_species_df_R.txt|This file is the source file for the ARChES graphs in the `report.html` file. This tab-separated file can be used to verify if the weights added to each species is appropriate among other things.|
 
 ### Release and proposed features:
 
