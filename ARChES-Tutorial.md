@@ -151,7 +151,9 @@ Once the run is complete, the directory structure is as follows.
 
 The results directory has the output/a copy of the output from each job. The directory list is as follows.
 
-![]()
+
+![](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/results_dir.png)  
+
 |S.No|Directory|Content|
 |:---|--------------|------:|
 |1.|blast_files/|This directory contains a blast output file for *each common orthogroups* blasted against the reference protein database.|
@@ -161,7 +163,7 @@ The results directory has the output/a copy of the output from each job. The dir
 ...
 
 The files list in results is as follows.
-
+![](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/results_files.png)  
 
 ### Release and proposed features:
 
