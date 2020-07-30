@@ -178,10 +178,6 @@ The files list in the results is as follows.
 |8.|annotated_blast_file.txt|Refer 6.|
 |9.|all_species_df_R.txt|This file is the source file for the ARChES graphs in the `report.html` file. This tab-separated file can be used to verify if the weights added to each species is appropriate among other things.|
 
-### Release and proposed features:
-
-will be updated soon...
-
 ### References:
 
 1. [*De novo* transcriptome assembly, functional annotation and differential gene expression analysis of juvenile and adult *E. fetida*, a model oligochaete used in ecotoxicological studies](https://link.springer.com/article/10.1186/s40659-017-0114-y).  
