@@ -1,3 +1,3 @@
-### Release and proposed features:
+### Proposed Features:
 
 will be updated soon...
