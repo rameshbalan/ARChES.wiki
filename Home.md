@@ -1,1 +1,1 @@
-Welcome to the dcp wiki!
+Welcome to the ARChES wiki!
