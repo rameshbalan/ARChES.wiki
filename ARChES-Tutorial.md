@@ -21,7 +21,7 @@ There are several published DC analyses work on various species [[1-6](https://g
 		- If conda is installed properly you should see `(base)` before the hostname on the terminal.
                 ![conda](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/conda_installation.png)
 
-- Once conda is installed and in the `$PATH`, install snakemake.
+- Once conda is installed and is in the `$PATH`, install snakemake.
 
 	- [snakemake](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html)
 		- This is a conda env and can be installed as follows.
