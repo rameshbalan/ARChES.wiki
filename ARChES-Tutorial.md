@@ -7,10 +7,16 @@ There are several published DC analyses work on various species [[1-6](https://g
 
 #### Installation:
 
-- Download conda and walk through the installation steps of conda:
+- Download conda for your operating system and walk through the installation steps as given [here](https://conda.io/projects/conda/en/latest/user-guide/install/index.html). Installation instruction for Linux is given below:
 
 	- [conda](https://docs.conda.io/en/latest/miniconda.html)
-		- `conda` should be available in the `$PATH`
+		```
+		# Download conda with python 3.7
+		wget https://repo.anaconda.com/miniconda/Miniconda3-py37_4.8.3-Linux-x86_64.sh
+		# Install Conda
+		bash Miniconda3-py37_4.8.3-Linux-x86_64.sh
+		```
+		- Please make sure to **type "yes" to initialize conda to your path** during installation. This will add `conda` to your `$PATH`. If needed, you can change the prefix of conda's installation location.
 		- The workflow was tested in python `3.7` and conda version `4.8.3`.
 		- If conda is installed properly you should see `(base)` before the hostname on the terminal.
                 ![conda](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/conda_installation.png)
