@@ -113,7 +113,7 @@ The directories and their contents are as follows:
 
 For the purpose of this tutorial, the `config.yml` is configured and the `data` directory holds sample data from five different beetle species. `T_conf` samples in the data is the species with the `Neo-X`.
 
-For analyses with a different dataset, replace the `data` directory with your data. Please hold all your sequence files, samples and tree in a single directory.
+For analyses with a different dataset, replace the `data` directory with your data. Please have all your sequence files, samples and tree in a single directory.
 
 Test the number of jobs for the workflow as follows.
 
