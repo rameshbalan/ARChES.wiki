@@ -93,9 +93,9 @@ Once the installation is complete, download the repository and test the workflow
 
 ```bash
 # Download the repository
-git clone https://github.com/rameshbalan/dcp.git
-# change the working directory to dcp
-cd dcp
+git clone https://github.com/rameshbalan/ARChES.git
+# change the working directory to ARChES
+cd ARChES
 ```
 ![workflow](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/download_dcp.png)
 
