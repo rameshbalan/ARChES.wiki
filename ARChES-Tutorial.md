@@ -18,7 +18,7 @@ There are several published DC analyses work on various species [[1-6](https://g
 		```
 		- Please make sure to **type "yes" to initialize conda to your path** during installation. This will add `conda` to your `$PATH`. If needed, you can change the prefix of conda's installation location.
 		- The workflow was tested in python `3.7` and conda version `4.8.3`.
-		- If conda is installed properly you should see `(base)` before the hostname on the terminal.
+		- If conda is installed properly you should see `(base)` before the username on the terminal.
                 ![conda](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/conda_installation.png)
 
 - Once conda is installed and is in the `$PATH`, install snakemake.
