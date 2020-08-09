@@ -36,15 +36,15 @@ There are several published DC analyses work on various species [[1-6](https://g
 		- To check if snakemake is installed properly, activate the environment and type `snakemake --version` as follows.
                 ![](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/snakemake.png)
 
-- Finally, install `singularity`.
+<!-- - Finally, install `singularity`.
 	- [singularity](https://sylabs.io/guides/3.5/user-guide/quick_start.html#quick-installation-steps)
 		- singularity is available as a module in TACC and other HPCs.
 		 	```bash
 			# This command searches for available singularity version in TACC
 			module spider singularity
 			```
-		- For local install singularity can be installed as follows.  
-			- Install system Dependencies  
+		- For local install singularity can be installed as follows.
+			- Install system Dependencies
 			```bash
 			sudo apt-get update && sudo apt-get install -y \
 			build-essential \
@@ -66,7 +66,7 @@ There are several published DC analyses work on various species [[1-6](https://g
 			# Add go the path in .bashrc or .profile
 			export PATH=$PATH:/usr/local/go/bin
 			```
-			- Download singularity.  
+			- Download singularity.
 
 			```bash
 			export VERSION=3.5.3 && \
@@ -83,7 +83,7 @@ There are several published DC analyses work on various species [[1-6](https://g
 			- This adds singularity to `/usr/local/bin` and should be available in your `$PATH`
 		- The workflow was tested in singularity version `3.5.3`
 		- To check if singularity is installed properly, type `singularity version`
-                ![singularity](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/singularity.png)
+                ![singularity](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/singularity.png) -->
 
 #### Dry Run:
 
@@ -118,7 +118,7 @@ For analyses with a different dataset, replace the `data` directory with your da
 Test the number of jobs for the workflow as follows.
 
 ```bash
-snakemake --cores 16 --use-conda --use-singularity -np
+snakemake --cores 16 --use-conda -np
 ```
 
 |S.No|Flag|Purpose|
@@ -137,7 +137,7 @@ snakemake --cores 16 --use-conda --use-singularity -np
 If everything looks good, run the workflow as follows.
 
 ```bash
-snakemake --cores 16 --use-conda --use-singularity
+snakemake --cores 16 --use-conda
 ```
 
 #### Results:
