@@ -97,7 +97,7 @@ git clone https://github.com/rameshbalan/ARChES.git
 # change the working directory to ARChES
 cd ARChES
 ```
-![workflow](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/download_dcp.png)
+![workflow](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/arches.png)
 
 The directories and their contents are as follows:
 
@@ -125,12 +125,11 @@ snakemake --cores 16 --use-conda -np
 |:---|----|------:|
 |1.|--cores|Number of available cores for the analyses|
 |2.|--use-conda|Flag to make use of different conda environments specific to each analyses/rule in the workflow|
-|3.|--use-singularity|Flag to use container image. `Trinity` is involved from the container image.|
-|4.|-n|Flag to Dry-Run|
-|5.|-p|Flag to print the dry-run output to the terminal|
+|3.|-n|Flag to Dry-Run|
+|4.|-p|Flag to print the dry-run output to the terminal|
 
-![dry](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/dry.png)
-![dry_run](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/dry_run.png)
+![dry](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/arches_np.png)
+![dry_run](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/arches_np_out.png)
 
 #### Run:
 
@@ -143,7 +142,7 @@ snakemake --cores 16 --use-conda
 #### Results:
 Once the run is complete, the directory structure is as follows.
 
-![](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/results.png)
+![](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/arches_results.png)
  
 |S.No|File/Directory|Content|
 |:---|--------------|------:|
