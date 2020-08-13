@@ -87,7 +87,7 @@ There are several published DC analyses work on various species [[1-6](https://g
 
 #### Dry Run:
 
-> Please note that several conda environments and singularity container used in this tutorial takes about ~7.5Gb  The complete tutorial takes about ~10Gb.
+> Please note that several conda environments used in this tutorial takes about ~7.5GB  The complete tutorial takes about ~10GB.
 
 Once the installation is complete, download the repository and test the workflow as follows.
 
