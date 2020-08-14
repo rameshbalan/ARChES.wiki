@@ -5,6 +5,9 @@ There are several published DC analyses work on various species [[1-6](https://g
 
 ### Tutorial:
 
+> Please note that several conda environments used in this tutorial takes about ~7.5GB  The complete tutorial takes about ~10GB of disk space.
+
+
 #### Installation:
 
 - Download conda for your operating system and walk through the installation steps as given [here](https://conda.io/projects/conda/en/latest/user-guide/install/index.html). Installation instruction for Linux is given below:
@@ -86,8 +89,6 @@ There are several published DC analyses work on various species [[1-6](https://g
                 ![singularity](https://raw.githubusercontent.com/rameshbalan/dcp_wiki/master/singularity.png) -->
 
 #### Dry Run:
-
-> Please note that several conda environments used in this tutorial takes about ~7.5GB  The complete tutorial takes about ~10GB.
 
 Once the installation is complete, download the repository and test the workflow as follows.
 
