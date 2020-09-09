@@ -8,7 +8,7 @@ There are several published DC analyses work on various species [[1-6](https://g
 > Please note that several conda environments used in this tutorial takes about ~7.5GB  The complete tutorial takes about ~10GB of disk space.
 The entire tutorial takes about ~3 hours on an Intel(R) Xeon(R) CPU E5520 @2.27GHz processor with 16 cores and 64 GB RAM and it takes about ~6 hours on a Xeon E5-2690 v3@2.6GHz processor with 24 cores and 64 GB RAM available at TACC to complete the workflow.
 
-> Note: The graphs (report.html) generated in the latest version of the workflow is not interactive. 
+> Note: The graphs (report.html) generated in the latest version of the workflow are not interactive. 
 
 #### Installation:
 
